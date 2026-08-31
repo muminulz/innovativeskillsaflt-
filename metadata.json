@@ -1,0 +1,6 @@
+{
+  "name": "Innovative Skills - Affiliate Earnings Dashboard",
+  "description": "Official Affiliate Enrollment & Earnings Dashboard for Innovative Skills Ltd with real-time gift calculations, course catalog, milestone tracking, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
